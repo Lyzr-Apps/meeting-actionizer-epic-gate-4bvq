@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Meeting Content Upload", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Meeting Action Coordinator", "nodeCategory": "agent"},
+    {"id": "analyzer_agent", "type": "Agent", "label": "Meeting Analyzer Agent", "nodeCategory": "agent"},
+    {"id": "categorizer_agent", "type": "Agent", "label": "Action Item Categorizer Agent", "nodeCategory": "agent"},
+    {"id": "generator_agent", "type": "Agent", "label": "Output Generator Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Analysis Results", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "analyzer_agent"},
+    {"source": "manager_agent", "target": "categorizer_agent"},
+    {"source": "manager_agent", "target": "generator_agent"},
+    {"source": "analyzer_agent", "target": "output_node"},
+    {"source": "categorizer_agent", "target": "output_node"},
+    {"source": "generator_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "manager": {"id": "699c6213dbe0724fa053698a", "name": "Meeting Action Coordinator"},
+    "meeting_analyzer": {"id": "699c61fd600ae54fea781d80", "name": "Meeting Analyzer Agent"},
+    "action_categorizer": {"id": "699c61e95f908714bdc3d9e5", "name": "Action Item Categorizer Agent"},
+    "output_generator": {"id": "699c61ea76330e6a320ece91", "name": "Output Generator Agent"}
+  }
+}

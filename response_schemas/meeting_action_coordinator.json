@@ -1,0 +1,21 @@
+{
+  "agent_name": "Meeting Action Coordinator",
+  "agent_id": "699c6213dbe0724fa053698a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "schema": {
+    "internal_summary": {
+      "decisions": [{"description": "string", "context": "string", "owner": "string"}],
+      "blockers": [{"description": "string", "owner": "string", "suggested_resolution": "string"}],
+      "open_questions": [{"question": "string", "owner": "string"}],
+      "dependencies": [{"description": "string", "depends_on": "string", "owner": "string"}],
+      "approvals": [{"description": "string", "approver": "string"}],
+      "tasks": [{"description": "string", "owner": "string", "priority": "string", "timeline": "string"}],
+      "risks": [{"description": "string", "mitigation": "string"}]
+    },
+    "client_summary": "string",
+    "follow_up_checklist": [{"item_number": "number", "task": "string", "owner": "string", "priority": "string", "timeline": "string"}]
+  }
+}

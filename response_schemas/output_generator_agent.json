@@ -1,0 +1,21 @@
+{
+  "agent_name": "Output Generator Agent",
+  "agent_id": "699c61ea76330e6a320ece91",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "internal_summary": {
+      "decisions": [{"description": "string", "context": "string", "owner": "string"}],
+      "blockers": [{"description": "string", "owner": "string", "suggested_resolution": "string"}],
+      "open_questions": [{"question": "string", "owner": "string"}],
+      "dependencies": [{"description": "string", "depends_on": "string", "owner": "string"}],
+      "approvals": [{"description": "string", "approver": "string"}],
+      "tasks": [{"description": "string", "owner": "string", "priority": "string", "timeline": "string"}],
+      "risks": [{"description": "string", "mitigation": "string"}]
+    },
+    "client_summary": "string",
+    "follow_up_checklist": [{"item_number": "number", "task": "string", "owner": "string", "priority": "string", "timeline": "string"}]
+  }
+}

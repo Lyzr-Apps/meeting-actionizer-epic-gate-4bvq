@@ -1,0 +1,12 @@
+{
+  "agent_name": "Action Item Categorizer Agent",
+  "agent_id": "699c61e95f908714bdc3d9e5",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "categorized_items": [{"description": "string", "category": "string", "priority": "string", "timeline": "string", "owner": "string", "ambiguity_flag": "string"}],
+    "summary": {"total_items": "number", "critical_count": "number", "high_count": "number", "medium_count": "number", "unassigned_count": "number", "ambiguous_count": "number"}
+  }
+}

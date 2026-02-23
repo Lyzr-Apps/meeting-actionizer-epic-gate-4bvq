@@ -1,0 +1,14 @@
+{
+  "manager_agent_id": "699c6213dbe0724fa053698a",
+  "sub_agent_ids": {
+    "meeting_analyzer": "699c61fd600ae54fea781d80",
+    "action_categorizer": "699c61e95f908714bdc3d9e5",
+    "output_generator": "699c61ea76330e6a320ece91"
+  },
+  "all_agent_ids": [
+    "699c6213dbe0724fa053698a",
+    "699c61fd600ae54fea781d80",
+    "699c61e95f908714bdc3d9e5",
+    "699c61ea76330e6a320ece91"
+  ]
+}

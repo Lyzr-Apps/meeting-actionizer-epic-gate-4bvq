@@ -1,0 +1,18 @@
+{
+  "agent_name": "Meeting Analyzer Agent",
+  "agent_id": "699c61fd600ae54fea781d80",
+  "agent_type": "json",
+  "accessor": "result",
+  "has_module_outputs": false,
+  "is_manager": false,
+  "schema": {
+    "decisions": [{"description": "string", "owner": "string", "context": "string"}],
+    "blockers": [{"description": "string", "owner": "string", "context": "string"}],
+    "open_questions": [{"description": "string", "owner": "string", "context": "string"}],
+    "dependencies": [{"description": "string", "owner": "string", "depends_on": "string", "context": "string"}],
+    "approvals": [{"description": "string", "approver": "string", "context": "string"}],
+    "ownership_assignments": [{"task": "string", "owner": "string", "context": "string"}],
+    "implicit_tasks": [{"description": "string", "inferred_from": "string"}],
+    "risks": [{"description": "string", "context": "string"}]
+  }
+}

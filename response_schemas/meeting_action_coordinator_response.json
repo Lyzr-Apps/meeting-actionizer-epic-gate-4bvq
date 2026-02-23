@@ -1,0 +1,130 @@
+{
+  "agent_name": "Meeting Action Coordinator",
+  "agent_id": "699c6213dbe0724fa053698a",
+  "description": "Coordinates the end-to-end meeting analysis workflow \u2014 routes user-uploaded content to extraction, categorization, and output generation sub-agents, then aggregates and presents the final combined result",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "internal_summary": {
+      "decisions": [
+        {
+          "description": "string",
+          "context": "string",
+          "owner": "string"
+        }
+      ],
+      "blockers": [
+        {
+          "description": "string",
+          "owner": "string",
+          "suggested_resolution": "string"
+        }
+      ],
+      "open_questions": [
+        {
+          "question": "string",
+          "owner": "string"
+        }
+      ],
+      "dependencies": [
+        {
+          "description": "string",
+          "depends_on": "string",
+          "owner": "string"
+        }
+      ],
+      "approvals": [
+        {
+          "description": "string",
+          "approver": "string"
+        }
+      ],
+      "tasks": [
+        {
+          "description": "string",
+          "owner": "string",
+          "priority": "string",
+          "timeline": "string"
+        }
+      ],
+      "risks": [
+        {
+          "description": "string",
+          "mitigation": "string"
+        }
+      ]
+    },
+    "client_summary": "string",
+    "follow_up_checklist": [
+      {
+        "item_number": "number",
+        "task": "string",
+        "owner": "string",
+        "priority": "string",
+        "timeline": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "internal_summary": {
+      "decisions": [
+        {
+          "description": "sample string",
+          "context": "sample string",
+          "owner": "sample string"
+        }
+      ],
+      "blockers": [
+        {
+          "description": "sample string",
+          "owner": "sample string",
+          "suggested_resolution": "sample string"
+        }
+      ],
+      "open_questions": [
+        {
+          "question": "sample string",
+          "owner": "sample string"
+        }
+      ],
+      "dependencies": [
+        {
+          "description": "sample string",
+          "depends_on": "sample string",
+          "owner": "sample string"
+        }
+      ],
+      "approvals": [
+        {
+          "description": "sample string",
+          "approver": "sample string"
+        }
+      ],
+      "tasks": [
+        {
+          "description": "sample string",
+          "owner": "sample string",
+          "priority": "sample string",
+          "timeline": "sample string"
+        }
+      ],
+      "risks": [
+        {
+          "description": "sample string",
+          "mitigation": "sample string"
+        }
+      ]
+    },
+    "client_summary": "sample string",
+    "follow_up_checklist": [
+      {
+        "item_number": 0,
+        "task": "sample string",
+        "owner": "sample string",
+        "priority": "sample string",
+        "timeline": "sample string"
+      }
+    ]
+  }
+}
